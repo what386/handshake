@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=handshake
+GenericName=Network Manager
+Comment=Connect to networks and manage NetworkManager profiles
+Exec=handshake
+Icon=network-workgroup
+Terminal=false
+Categories=Network;
+Keywords=NetworkManager;Wi-Fi;Ethernet;VPN;Hotspot;
+StartupNotify=true
